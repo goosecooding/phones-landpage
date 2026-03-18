@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>devixa.phone — Power in Your Hands</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Cart Toast -->
+    <div id="cart-feedback">✓ Added to your cart</div>
+
+    <!-- ========================
+       INTRO OVERLAY
+  ======================== -->
+    <div id="intro">
+        <div id="intro-logo">devixa.phone</div>
+        <div id="intro-hook">Power in Your Hands</div>
+    </div>
+
+    <!-- ========================
+       NAVIGATION
+  ======================== -->
+    <nav>
+        <a href="#" class="nav-logo">devixa.phone</a>
+        <ul class="nav-links">
+            <li><a href="#brands-section">Brands</a></li>
+            <li><a href="#pricing-section">Pricing</a></li>
+            <li><a href="#features-section">Specs</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"></button>
+    </nav>
+
+    <!-- ========================
+       HERO SECTION
+  ======================== -->
+    <section id="hero">
+        <p class="hero-label">Est. 2024 — Premium Mobile</p>
+        <h1 class="hero-headline">The phone that <em>redefines</em> everything</h1>
+        <p class="hero-sub">Engineered for those who refuse to settle. Every curve, every pixel, every interaction —
+            crafted to perfection.</p>
+
+        <!--
+      ── PHONE SHOWCASE ──
+
+        -->
+        <div id="phone-showcase">
+
+
+            <div class="phone-card phone-main floating" id="phoneMain">
+                <img id="mainPhoneImg"
+                    src="brand-new-iphone-17-pro-max-in-cosmic-orange-on-black-background-removebg-preview.png"
+                    alt="Devixa flagship phone" draggable="false" />
+            </div>
+
+        </div><!-- /#phone-showcase -->
+
+        <!-- Colour swatches — click to tint the phone card's glow -->
+        <div class="color-swatches" id="swatches">
+            <div class="swatch s-gold   active" data-color="#c8a96e" title="Champagne Gold"></div>
+            <div class="swatch s-silver" data-color="#b0b8c1" title="Arctic Silver"></div>
+            <div class="swatch s-black" data-color="#1a1a1a" title="Midnight Black"></div>
+            <div class="swatch s-blue" data-color="#2a4a8a" title="Deep Blue"></div>
+        </div>
+
+        <!-- CTA -->
+        <div class="hero-cta-wrap" id="heroCta">
+            <button class="btn-cta" id="orderBtn"><span>Order Now</span></button>
+            <p class="cta-sub">Free shipping · 30-day returns · 2-year warranty</p>
+        </div>
+    </section>
+
+    <!-- ========================
+       SPECS TICKER
+  ======================== -->
+    <div id="ticker-wrap">
+        <div class="ticker">
+            <span><b>50MP</b> Triple Camera</span>
+            <span><b>6.7″</b> AMOLED Display</span>
+            <span><b>5000mAh</b> Battery</span>
+            <span><b>120Hz</b> ProMotion</span>
+            <span><b>IP68</b> Water Resistant</span>
+            <span><b>256GB</b> Base Storage</span>
+            <span><b>12GB</b> RAM</span>
+            <span><b>Titanium</b> Frame</span>
+            <!-- duplicate for seamless loop -->
+            <span><b>50MP</b> Triple Camera</span>
+            <span><b>6.7″</b> AMOLED Display</span>
+            <span><b>5000mAh</b> Battery</span>
+            <span><b>120Hz</b> ProMotion</span>
+            <span><b>IP68</b> Water Resistant</span>
+            <span><b>256GB</b> Base Storage</span>
+            <span><b>12GB</b> RAM</span>
+            <span><b>Titanium</b> Frame</span>
+        </div>
+    </div>
+
+    <!-- ========================
+       FEATURES / STATS
+  ======================== -->
+    <div id="features-section">
+        <div class="features-grid">
+            <div class="feature-col reveal">
+                <span class="feature-stat-label">Camera System</span>
+                <span class="feature-stat">50<small>MP</small></span>
+                <p class="feature-desc">
+                    A triple-lens system engineered for cinematic precision. Night mode, optical zoom, and AI-enhanced
+                    processing — your world in extraordinary detail.
+                </p>
+            </div>
+            <div class="feature-col reveal">
+                <span class="feature-stat-label">Battery Life</span>
+                <span class="feature-stat">48<small>hr</small></span>
+                <p class="feature-desc">
+                    Two full days on a single charge. Intelligent power management adapts to your habits, so you're
+                    never searching for an outlet again.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- ========================
+       BRANDS SECTION
+  ======================== -->
+    <div id="brands-section">
+        <div class="section-wrap">
+
+            <div class="brands-header">
+                <p class="section-eyebrow">Curated Collection</p>
+                <h2 class="section-title reveal">The world's finest <em>brands</em></h2>
+            </div>
+
+            <div class="brands-grid">
+                <div class="brand-item reveal" data-brand="samsung">
+                    <div class="brand-name">Samsung</div>
+                    <div class="brand-tagline">Galaxy Series — Innovation at scale</div>
+                    <div class="brand-badge">Premium Partner</div>
+                    <span class="brand-arrow">→</span>
+                </div>
+                <div class="brand-item reveal" data-brand="apple">
+                    <div class="brand-name">Apple</div>
+                    <div class="brand-tagline">iPhone Series — The benchmark</div>
+                    <div class="brand-badge">Exclusive Stock</div>
+                    <span class="brand-arrow">→</span>
+                </div>
+                <div class="brand-item reveal" data-brand="xiaomi">
+                    <div class="brand-name">Xiaomi</div>
+                    <div class="brand-tagline">Redmi & Mi — Value redefined</div>
+                    <div class="brand-badge">Best Value</div>
+                    <span class="brand-arrow">→</span>
+                </div>
+                <div class="brand-item reveal" data-brand="others">
+                    <div class="brand-name">& Others</div>
+                    <div class="brand-tagline">Sony · OnePlus · Google · Nothing</div>
+                    <div class="brand-badge">Curated Selection</div>
+                    <span class="brand-arrow">→</span>
+                </div>
+            </div>
+
+            <!--
+        Brand detail panel.
+        Opens below the grid with a smooth max-height transition.
+        No overflow issues — content is sized to fit within max-height.
+      -->
+            <div id="brand-panel">
+                <div class="brand-panel-inner">
+
+                    <div class="bp-phone-img">
+                        <img id="bp-img" src="w.png" alt="Brand phone" />
+                    </div>
+                    <div class="bp-info">
+                        <h3 id="bp-title"></h3>
+                        <ul class="bp-features" id="bp-features"></ul>
+                        <p class="bp-desc" id="bp-desc"></p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- ========================
+       PRICING SECTION
+  ======================== -->
+    <div id="pricing-section">
+        <div class="section-wrap">
+
+            <p class="section-eyebrow">Simple Pricing</p>
+            <h2 class="section-title reveal">Choose your <em>device</em></h2>
+
+            <div class="pricing-grid">
+
+                <!-- Samsung -->
+                <div class="pricing-card reveal">
+                    <!-- REPLACE src with real Samsung image -->
+                    <div class="card-phone-img">
+                        <img src="w.png" alt="Samsung Galaxy S25" />
+                    </div>
+                    <p class="pc-brand">Samsung</p>
+                    <p class="pc-name">Galaxy S25</p>
+                    <p class="pc-storage">128 GB · 8 GB RAM</p>
+                    <p class="pc-price"><sup>$</sup>799</p>
+                    <p class="pc-per">or $33/mo for 24 months</p>
+                    <button class="btn-buy add-cart-btn">Buy Now</button>
+                </div>
+
+                <!-- Apple — featured -->
+                <div class="pricing-card featured reveal">
+                    <div class="featured-badge">Most Popular</div>
+                    <!-- REPLACE src with real iPhone image -->
+                    <div class="card-phone-img">
+                        <img src="brand-new-iphone-17-pro-max-in-cosmic-orange-on-black-background-removebg-preview.png"
+                            alt="iPhone 16 Pro" />
+                    </div>
+                    <p class="pc-brand">Apple</p>
+                    <p class="pc-name">iPhone 16 Pro</p>
+                    <p class="pc-storage">256 GB · Titanium</p>
+                    <p class="pc-price"><sup>$</sup>1199</p>
+                    <p class="pc-per">or $49/mo for 24 months</p>
+                    <button class="btn-buy add-cart-btn">Buy Now</button>
+                </div>
+
+                <!-- Xiaomi -->
+                <div class="pricing-card reveal">
+                    <!-- REPLACE src with real Xiaomi image -->
+                    <div class="card-phone-img">
+                        <img src="xi.png" alt="Xiaomi 14 Ultra" />
+                    </div>
+                    <p class="pc-brand">Xiaomi</p>
+                    <p class="pc-name">14 Ultra</p>
+                    <p class="pc-storage">512 GB · 16 GB RAM</p>
+                    <p class="pc-price"><sup>$</sup>899</p>
+                    <p class="pc-per">or $37/mo for 24 months</p>
+                    <button class="btn-buy add-cart-btn">Buy Now</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================
+       FOOTER
+  ======================== -->
+    <footer id="footer">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">devixa.phone</div>
+                <p class="footer-desc">The world's most curated mobile experience. Premium devices, delivered with care.
+                </p>
+                <div class="social-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Products</h4>
+                <ul>
+                    <li><a href="#">Samsung Galaxy</a></li>
+                    <li><a href="#">Apple iPhone</a></li>
+                    <li><a href="#">Xiaomi Series</a></li>
+                    <li><a href="#">Accessories</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Devixa</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Partners</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Warranty</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2024 Devixa Technologies Inc. — All rights reserved.</span>
+            <span>hello@devixa.phone · +1 (800) 000-0000 · San Francisco, CA</span>
+        </div>
+    </footer>
+
+    <!-- ========================
+       JAVASCRIPT
+  ======================== -->
+    <script src="script.js">
+    </script>
+</body>
+
+</html>
